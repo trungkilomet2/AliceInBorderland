@@ -16,7 +16,7 @@ This is a game development project built with Unity. I'm using it to explore gam
 
 The project is still being worked on, so some features and details may change over time.
 ## Gameplay & GIF
-[![AIBL](https://youtube.com)](https://youtu.be/ynn1G8HIdUk)
+[![AliceInBorderland gameplay video](https://img.youtube.com/vi/ynn1G8HIdUk/hqdefault.jpg)](https://youtu.be/ynn1G8HIdUk)
 
 ![Warrior gameplay](https://res.cloudinary.com/dnrshhldc/image/upload/v1796802739/Wario_ekglom.gif)
 
