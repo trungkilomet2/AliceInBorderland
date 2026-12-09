@@ -15,6 +15,12 @@ A 2D action game built with Unity, inspired by *Alice in Borderland*. Pick a cha
 This is a game development project built with Unity. I'm using it to explore game development and gradually build the different parts of the game.
 
 The project is still being worked on, so some features and details may change over time.
+## Gameplay & GIF
+[![Watch Gameplay](https://youtu.be/ynn1G8HIdUk)
+
+![Warrior gameplay](https://res.cloudinary.com/dnrshhldc/image/upload/v1796802739/Wario_ekglom.gif)
+
+![Summoner gameplay](https://res.cloudinary.com/dnrshhldc/image/upload/v1796802761/Summoner_sxnz73.gif)
 
 ## Features
 
@@ -103,19 +109,5 @@ I'm currently working on the shared gameplay systems that every character uses:
 **Common systems and items**
 - Armor and helmet items with four tiers each (I to IV) under `Assets/Scripts/Common/Items`
 - Equipment tooltip for showing item and weapon information (`EquipmentToolTip`)
-
-### Warrior
-![Warrior gameplay](https://res.cloudinary.com/dnrshhldc/image/upload/v1796802739/Wario_ekglom.gif)
-
-### Summoner
-![Summoner gameplay](https://res.cloudinary.com/dnrshhldc/image/upload/v1796802761/Summoner_sxnz73.gif)
-
-I'll update this section as the project develops, including gameplay details, screenshots, and implementation notes.
-
-## License
-
-No license has been specified yet. Please contact the repository owner before reusing or distributing any part of this project.
-
 ---
 
-*Thanks for checking out the project!*
